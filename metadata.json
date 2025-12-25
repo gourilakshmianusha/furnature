@@ -1,0 +1,7 @@
+{
+  "name": "Vivre Interiors AI",
+  "description": "A high-end interior design platform featuring AI-powered mood board generation, style exploration, and personalized design consultation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
